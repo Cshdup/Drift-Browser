@@ -80,7 +80,7 @@ Please report issues or submit suggestions through our official Discord server.
 
 - **GitHub:** https://github.com/Cshdup/Drift-Browser
 - **Website:** [Coming Soon]
-- **Discord:** [Insert Discord Invite]
+- **Discord:** https://discord.gg/krqccBSgyq
 
 ---
 
